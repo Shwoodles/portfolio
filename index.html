@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23f7f5f2' text-anchor='middle'%3ETK%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --ink:#111110; --paper:#f7f5f2; --muted:#6d675f; --line:#ded8d0;
@@ -42,6 +43,7 @@
   .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
   h1{font:400 clamp(38px,6.4vw,76px)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 26px;max-width:23ch;text-wrap:balance}
   h1 em{font-style:italic;color:var(--accent)}
+  h1 .nw{white-space:nowrap}
   .lede{max-width:56ch;font-size:19px;color:#3b362f}
   .facts{display:flex;flex-wrap:wrap;gap:36px;margin-top:44px}
   .fact b{display:block;font:500 13px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
@@ -134,7 +136,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="kicker"><span class="dot"></span><span class="label">Cape Town · working remotely since 2022</span></div>
-    <h1>Client sites built on WordPress and Elementor — designed, shipped, then <em>kept alive</em>.</h1>
+    <h1>Client sites built on WordPress and <span class="nw">Elementor —</span> designed, shipped, then <em>kept alive</em>.</h1>
     <p class="lede">I build the page layouts, landing pages and e-commerce that local businesses sell through, and I stay on the site after launch for speed, upkeep and content. Six live sites below, all built or maintained by me.</p>
     <div class="facts">
       <div class="fact"><b>Sites shipped</b><span>WordPress, Elementor Pro, WooCommerce</span></div>
